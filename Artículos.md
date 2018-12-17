@@ -1,8 +1,8 @@
-articulo 1. asdkjflsdfja
+Articulo 1. asdkjflsdfja
 
 REsumen: ASLDFJASLÑDJFASDF
 
 LINK:
 
-aRTICULO 2: SDJFÑLASDJF
+ARTICULO 2: SDJFÑLASDJF
 rESUMEN: SÑDLFKJASÑD
