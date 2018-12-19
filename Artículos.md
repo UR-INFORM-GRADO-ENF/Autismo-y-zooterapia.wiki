@@ -12,7 +12,7 @@ es la terapia asistida con animales, siendo sus ámbitos de actuación prioritar
 la psicología/psiquiatría, la integración social y la gerontología. En el futuro, estudios similares comprobarán si esta
 tendencia expansiva sigue creciendo o se estabiliza.
 
-LINK:
+LINK:[Articulo IAA](https://github.com/UR-INFORM-GRADO-ENF/Autismo-y-zooterapia/blob/master/IAA.pdf)
 
 ARTICULO 2: SDJFÑLASDJF
 rESUMEN: SÑDLFKJASÑD
