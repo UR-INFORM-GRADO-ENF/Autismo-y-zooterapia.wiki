@@ -36,7 +36,7 @@ Key words. Autistic disorder. Diagnostic techniques and procedures. Diagnostic t
 Mass screening. Needs assessment. Practice guidelines. Red flags. Risk factors. Sensitivity and specificity
 
 
-Link:
+Link:[Guía de buenas prácticas](https://github.com/UR-INFORM-GRADO-ENF/Autismo-y-zooterapia/blob/master/Gu%C3%ADa%20para%20Detecci%C3%B3n%20Temprana%20trastornos%20del%20espectro%20autista.pdf)
 
 Título: Integration of therapies in autistic children; a survey based in Karachi, Pakistan
 
